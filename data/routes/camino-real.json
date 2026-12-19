@@ -1,0 +1,72 @@
+[
+  {
+    "stage": 1,
+    "station": "Mexico City",
+    "place_slug": "mexico-city",
+    "role": "The viceroyal capital",
+    "suggested_stay": "3 days",
+    "local_walking": "12 km centre",
+    "cost_per_day": "$50–100 / day",
+    "best_season": "Mar–May, Oct–Nov"
+  },
+  {
+    "stage": 2,
+    "station": "Puebla",
+    "place_slug": "puebla",
+    "role": "The angel city",
+    "suggested_stay": "2 days",
+    "local_walking": "8 km centre",
+    "cost_per_day": "$40–80 / day",
+    "best_season": "Mar–May, Oct–Nov"
+  },
+  {
+    "stage": 3,
+    "station": "Oaxaca",
+    "place_slug": "oaxaca",
+    "role": "The southern city",
+    "suggested_stay": "3 days",
+    "local_walking": "10 km city",
+    "cost_per_day": "$40–80 / day",
+    "best_season": "Oct–Apr"
+  },
+  {
+    "stage": 4,
+    "station": "Tehuantepec",
+    "place_slug": "tehuantepec",
+    "role": "The isthmus",
+    "suggested_stay": "1 day",
+    "local_walking": "4 km town",
+    "cost_per_day": "$30–60 / day",
+    "best_season": "Nov–Mar"
+  },
+  {
+    "stage": 5,
+    "station": "San Cristóbal",
+    "place_slug": "san-cristobal",
+    "role": "The highland grid",
+    "suggested_stay": "2–3 days",
+    "local_walking": "6 km town",
+    "cost_per_day": "$30–60 / day",
+    "best_season": "Nov–Apr"
+  },
+  {
+    "stage": 6,
+    "station": "Antigua",
+    "place_slug": "antigua",
+    "role": "The earthquake capital",
+    "suggested_stay": "3 days",
+    "local_walking": "8 km city",
+    "cost_per_day": "$40–80 / day",
+    "best_season": "Nov–Apr"
+  },
+  {
+    "stage": 7,
+    "station": "Guatemala City",
+    "place_slug": "guatemala-city",
+    "role": "The new capital",
+    "suggested_stay": "1 day",
+    "local_walking": "6 km centre",
+    "cost_per_day": "$40–80 / day",
+    "best_season": "Nov–Apr"
+  }
+]
