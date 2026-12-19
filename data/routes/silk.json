@@ -1,0 +1,72 @@
+[
+  {
+    "stage": 1,
+    "station": "Xi'an",
+    "place_slug": "xian",
+    "role": "The eastern terminus",
+    "suggested_stay": "2–3 days",
+    "local_walking": "14 km wall + city",
+    "cost_per_day": "$50–90 / day",
+    "best_season": "Mar–May, Sep–Nov"
+  },
+  {
+    "stage": 2,
+    "station": "Dunhuang",
+    "place_slug": "dunhuang",
+    "role": "The corridor's narrow point",
+    "suggested_stay": "2–3 days",
+    "local_walking": "12 km dunes + caves",
+    "cost_per_day": "$40–80 / day",
+    "best_season": "May, Jun, Sep, Oct"
+  },
+  {
+    "stage": 3,
+    "station": "Kashgar",
+    "place_slug": "kashgar",
+    "role": "The western gate",
+    "suggested_stay": "2–3 days",
+    "local_walking": "6 km lanes + Pamir road",
+    "cost_per_day": "$30–70 / day",
+    "best_season": "Apr, May, Sep, Oct"
+  },
+  {
+    "stage": 4,
+    "station": "Samarkand",
+    "place_slug": "samarkand",
+    "role": "The Sogdian market",
+    "suggested_stay": "2–3 days",
+    "local_walking": "8 km old city",
+    "cost_per_day": "$30–60 / day",
+    "best_season": "Apr–Jun, Sep–Oct"
+  },
+  {
+    "stage": 5,
+    "station": "Tbilisi",
+    "place_slug": "tbilisi",
+    "role": "The Caucasian branch",
+    "suggested_stay": "2–3 days",
+    "local_walking": "7 km old town",
+    "cost_per_day": "$40–80 / day",
+    "best_season": "Apr–Jun, Sep–Oct"
+  },
+  {
+    "stage": 6,
+    "station": "Cappadocia",
+    "place_slug": "cappadocia",
+    "role": "The Anatolian crossing",
+    "suggested_stay": "2–3 days",
+    "local_walking": "10 km valleys",
+    "cost_per_day": "$50–100 / day",
+    "best_season": "Apr–Jun, Sep–Oct"
+  },
+  {
+    "stage": 7,
+    "station": "Bursa",
+    "place_slug": "bursa",
+    "role": "The western terminus",
+    "suggested_stay": "2 days",
+    "local_walking": "6 km old city",
+    "cost_per_day": "$40–80 / day",
+    "best_season": "Apr–Jun, Sep–Nov"
+  }
+]
