@@ -1,0 +1,101 @@
+route,stage,from,to,place_slug,km,ascent_m,descent_m,grade,role,suggested_stay,local_walking,best_season,cost_per_day
+camino-frances,1,Saint-Jean-Pied-de-Port,Roncesvalles,,24.2,1312,557,Hard,,,,,
+camino-frances,2,Roncesvalles,Zubiri,,21.4,310,732,Moderate,,,,,
+camino-frances,3,Zubiri,Pamplona,,20.4,231,314,Easy,,,,,
+camino-frances,4,Pamplona,Puente la Reina,,23.9,414,507,Moderate,,,,,
+camino-frances,5,Puente la Reina,Estella,,21.6,399,326,Easy,,,,,
+camino-frances,6,Estella,Los Arcos,,21.3,388,363,Easy,,,,,
+camino-frances,7,Los Arcos,Logroño,,27.6,368,433,Moderate,,,,,
+camino-frances,8,Logroño,Nájera,,28.5,366,258,Moderate,,,,,
+camino-frances,9,Nájera,Santo Domingo de la Calzada,,20.7,327,179,Easy,,,,,
+camino-frances,10,Santo Domingo de la Calzada,Belorado,,22,328,196,Easy,,,,,
+camino-frances,11,Belorado,San Juan de Ortega,,24,435,510,Moderate,,,,,
+camino-frances,12,San Juan de Ortega,Burgos,,25.8,141,278,Moderate,,,,,
+camino-frances,13,Burgos,Hornillos del Camino,,20.3,103,148,Easy,,,,,
+camino-frances,14,Hornillos del Camino,Castrojeriz,,19.9,223,212,Easy,,,,,
+camino-frances,15,Castrojeriz,Frómista,,24.7,208,300,Moderate,,,,,
+camino-frances,16,Frómista,Carrión de los Condes,,18.8,108,120,Easy,,,,,
+camino-frances,17,Carrión de los Condes,Terradillos de los Templarios,,26.3,124,110,Moderate,,,,,
+camino-frances,18,Terradillos de los Templarios,Bercianos del Real Camino,,26.7,135,160,Easy,,,,,
+camino-frances,19,Bercianos del Real Camino,Mansilla de las Mulas,,26.3,90,120,Easy,,,,,
+camino-frances,20,Mansilla de las Mulas,León,,18.4,151,110,Easy,,,,,
+camino-frances,21,León,San Martín del Camino,,24.6,149,120,Easy,,,,,
+camino-frances,22,San Martín del Camino,Astorga,,28,170,160,Moderate,,,,,
+camino-frances,23,Astorga,Foncebadón,,25.8,584,180,Hard,,,,,
+camino-frances,24,Foncebadón,Ponferrada,,26.8,200,900,Hard,,,,,
+camino-frances,25,Ponferrada,Villafranca del Bierzo,,23.2,217,150,Moderate,,,,,
+camino-frances,26,Villafranca del Bierzo,O Cebreiro,,28.9,900,300,Hard,,,,,
+camino-frances,27,O Cebreiro,Triacastela,,20.6,300,600,Moderate,,,,,
+camino-frances,28,Triacastela,Sarria,,17.8,328,400,Easy,,,,,
+camino-frances,29,Sarria,Portomarín,,22.2,350,420,Easy,,,,,
+camino-frances,30,Portomarín,Palas de Rei,,24.8,450,400,Moderate,,,,,
+camino-frances,31,Palas de Rei,Arzúa,,28.5,400,450,Moderate,,,,,
+camino-frances,32,Arzúa,O Pedrouzo,,19.3,250,300,Easy,,,,,
+camino-frances,33,O Pedrouzo,Santiago de Compostela,,19.4,346,300,Easy,,,,,
+camino-real,1,Mexico City,,mexico-city,,,,,The viceroyal capital,3 days,12 km centre,"Mar–May, Oct–Nov",$50–100 / day
+camino-real,2,Puebla,,puebla,,,,,The angel city,2 days,8 km centre,"Mar–May, Oct–Nov",$40–80 / day
+camino-real,3,Oaxaca,,oaxaca,,,,,The southern city,3 days,10 km city,Oct–Apr,$40–80 / day
+camino-real,4,Tehuantepec,,tehuantepec,,,,,The isthmus,1 day,4 km town,Nov–Mar,$30–60 / day
+camino-real,5,San Cristóbal,,san-cristobal,,,,,The highland grid,2–3 days,6 km town,Nov–Apr,$30–60 / day
+camino-real,6,Antigua,,antigua,,,,,The earthquake capital,3 days,8 km city,Nov–Apr,$40–80 / day
+camino-real,7,Guatemala City,,guatemala-city,,,,,The new capital,1 day,6 km centre,Nov–Apr,$40–80 / day
+caravan,1,Marrakech,,marrakech,,,,,The northern market,2–3 days,10 km medina,Oct–Apr,$70–130 / day
+caravan,2,Aït Benhaddou,,ait-benhaddou,,,,,The Atlas crossing,1 day,3 km village,Oct–Apr,$60–100 / day
+caravan,3,Ouarzazate,,ouarzazate,,,,,The gate of the desert,1–2 days,5 km town,Oct–Apr,$60–110 / day
+caravan,4,Agdz,,agdz,,,,,The Draa oasis,1 day,5 km oasis,Oct–Apr,$50–90 / day
+caravan,5,Zagora,,zagora,,,,,The last town,1–2 days,6 km town,Oct–Apr,$50–90 / day
+caravan,6,M'Hamid,,mhamid,,,,,The last oasis,1–2 days,4 km oasis,Oct–Apr,$80–150 / day
+caravan,7,Timbuktu,,timbuktu,,,,,The southern port,History,Not accessible,—,—
+hanse,1,Bergen,,bergen,,,,,The northern kontor,2 days,6 km harbour,May–Sep,$110–180 / day
+hanse,2,Lübeck,,lubeck,,,,,The capital,2 days,7 km island,"May–Sep, Dec",$90–150 / day
+hanse,3,Visby,,visby,,,,,The Baltic entrepôt,2 days,8 km wall and town,Jun–Aug,$100–170 / day
+hanse,4,Gdańsk,,gdansk,,,,,The grain terminal,2 days,7 km old town,"May–Sep, Dec",$70–120 / day
+hanse,5,Riga,,riga,,,,,The Livonian port,2 days,7 km old town,May–Sep,$60–110 / day
+hanse,6,Tallinn,,tallinn,,,,,The eastern wall,2 days,8 km old town,"May–Sep, Dec",$70–120 / day
+hanse,7,Novgorod,,novgorod,,,,,The fur end,2 days,8 km city,May–Sep,$50–90 / day
+kumano,1,Kyoto,,kyoto,,,,,The departure,4 days,14 km city,"Mar–Apr, Oct–Nov","¥15,000–25,000 / day"
+kumano,2,Takijiri-ōji,,takijiri-oji,,,,,The first gate,2 days,13 km to Chikatsuyu,"Apr–May, Oct–Nov","¥10,000–16,000 / day"
+kumano,3,Chikatsuyu,,chikatsuyu,,,,,The village under the pass,2 days,21.5 km to Hongū,"Apr–May, Oct–Nov","¥10,000–16,000 / day"
+kumano,4,Hongū,,kumano-kodo,,,,,The middle shrine,4 days,38 km from Takijiri,"Apr–May, Oct–Nov","¥12,000–20,000 / day"
+kumano,5,Yunomine,,yunomine,,,,,The bath,2 days,5 km valley,"Apr–May, Oct–Nov","¥12,000–20,000 / day"
+kumano,6,Nachi,,nachi,,,,,The last shrine,2 days,3 km shrine paths,"Apr–May, Oct–Nov","¥12,000–20,000 / day"
+kumano,7,Shingū,,shingu,,,,,The river mouth,2 days,5 km town,"Mar–May, Oct–Nov","¥10,000–18,000 / day"
+maritime-silk,1,Quanzhou,,quanzhou,,,,,The Chinese port,2–3 days,6 km on foot,Oct–Apr,¥250–450
+maritime-silk,2,Hoi An,,hoi-an,,,,,The Vietnamese stop,2 days,4 km on foot,Feb–Aug,¥200–400
+maritime-silk,3,Malacca,,malacca,,,,,The strait,2,5 km on foot,Dec–Mar,¥200–380
+maritime-silk,4,Kochi,,kochi,,,,,The pepper coast,2,5 km on foot,Oct–Mar,¥200–350
+maritime-silk,5,Hormuz,,hormuz,,,,,The gulf,1–2 days,3 km on foot,Nov–Mar,¥150–300
+qhapaq,1,Cusco,,cusco,,,,,The knot,3 days,10 km city,May–Sep,$50–100 / day
+qhapaq,2,Chinchero,,chinchero,,,,,The highland estate,1 day,4 km village,May–Sep,$40–70 / day
+qhapaq,3,Pisac,,pisac,,,,,The valley control point,1–2 days,6 km ruins,May–Sep,$40–80 / day
+qhapaq,4,Ollantaytambo,,ollantaytambo,,,,,The royal estate,1–2 days,5 km town and ruins,May–Sep,$50–90 / day
+qhapaq,5,Km 82,,km-82,,,,,The trailhead,4 days,43 km trail,May–Sep,$250–450 permit + agency
+qhapaq,6,Machu Picchu,,machu-picchu,,,,,The royal retreat,1 day,5 km site,May–Sep,$45–70 entry + train
+qhapaq,7,Aguas Calientes,,aguas-calientes,,,,,The base town,1 day,4 km town,May–Sep,$50–100 / day
+silk,1,Xi'an,,xian,,,,,The eastern terminus,2–3 days,14 km wall + city,"Mar–May, Sep–Nov",$50–90 / day
+silk,2,Dunhuang,,dunhuang,,,,,The corridor's narrow point,2–3 days,12 km dunes + caves,"May, Jun, Sep, Oct",$40–80 / day
+silk,3,Kashgar,,kashgar,,,,,The western gate,2–3 days,6 km lanes + Pamir road,"Apr, May, Sep, Oct",$30–70 / day
+silk,4,Samarkand,,samarkand,,,,,The Sogdian market,2–3 days,8 km old city,"Apr–Jun, Sep–Oct",$30–60 / day
+silk,5,Tbilisi,,tbilisi,,,,,The Caucasian branch,2–3 days,7 km old town,"Apr–Jun, Sep–Oct",$40–80 / day
+silk,6,Cappadocia,,cappadocia,,,,,The Anatolian crossing,2–3 days,10 km valleys,"Apr–Jun, Sep–Oct",$50–100 / day
+silk,7,Bursa,,bursa,,,,,The western terminus,2 days,6 km old city,"Apr–Jun, Sep–Nov",$40–80 / day
+swahili-coast,1,Lamu,,,,,,,The northern end,,,,
+swahili-coast,2,Malindi,,,,,,,The Portuguese landfall,,,,
+swahili-coast,3,Mombasa,,,,,,,The great port,,,,
+swahili-coast,4,Tanga,,,,,,,The German port,,,,
+swahili-coast,5,Bagamoyo,,,,,,,The mainland terminus,,,,
+swahili-coast,6,Stone Town,,,,,,,The clove island,,,,
+swahili-coast,7,Kilwa Kisiwani,,,,,,,The gold port,,,,
+tea-horse,1,Pu'er,,,,,,,Where the leaf starts,,,,
+tea-horse,2,Dali,,,,,,,The horse fair,,,,
+tea-horse,3,Lijiang,,,,,,,The caravan's bank,,,,
+tea-horse,4,Shangri-La,,,,,,,The first plateau town,,,,
+tea-horse,5,Lhasa,,,,,,,Where the tea stopped,,,,
+west-highland-way,1,Milngavie,Drymen,,19,,,,,,,,
+west-highland-way,2,Drymen,Rowardennan,,24,,,,,,,,
+west-highland-way,3,Rowardennan,Inverarnan,,22.5,,,,,,,,
+west-highland-way,4,Inverarnan,Tyndrum,,19.5,,,,,,,,
+west-highland-way,5,Tyndrum,Inveroran,,14.5,,,,,,,,
+west-highland-way,6,Inveroran,Kingshouse,,16,,,,,,,,
+west-highland-way,7,Kingshouse,Kinlochleven,,14.5,,,,,,,,
+west-highland-way,8,Kinlochleven,Fort William,,24,,,,,,,,
