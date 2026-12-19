@@ -1,0 +1,52 @@
+[
+  {
+    "stage": 1,
+    "station": "Pu'er",
+    "slug": "pu-er",
+    "role": "Where the leaf starts",
+    "stay": "2–3 days",
+    "walking": "8–15 km a day",
+    "cost": "¥300–500 / day",
+    "season": "Oct–Apr"
+  },
+  {
+    "stage": 2,
+    "station": "Dali",
+    "slug": "dali",
+    "role": "The horse fair",
+    "stay": "2 days",
+    "walking": "6–12 km a day",
+    "cost": "¥250–450 / day",
+    "season": "Mar–May, Sep–Nov"
+  },
+  {
+    "stage": 3,
+    "station": "Lijiang",
+    "slug": "lijiang",
+    "role": "The caravan's bank",
+    "stay": "2–3 days",
+    "walking": "6–10 km a day",
+    "cost": "¥300–500 / day",
+    "season": "Mar–May, Oct–Nov"
+  },
+  {
+    "stage": 4,
+    "station": "Shangri-La",
+    "slug": "shangri-la",
+    "role": "The first plateau town",
+    "stay": "2–3 days",
+    "walking": "5–10 km a day",
+    "cost": "¥300–500 / day",
+    "season": "May–Oct"
+  },
+  {
+    "stage": 5,
+    "station": "Lhasa",
+    "slug": "lhasa",
+    "role": "Where the tea stopped",
+    "stay": "3–4 days",
+    "walking": "5–8 km a day",
+    "cost": "¥400–700 / day",
+    "season": "May–Oct"
+  }
+]
