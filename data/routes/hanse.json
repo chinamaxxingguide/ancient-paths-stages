@@ -1,0 +1,72 @@
+[
+  {
+    "stage": 1,
+    "station": "Bergen",
+    "place_slug": "bergen",
+    "role": "The northern kontor",
+    "suggested_stay": "2 days",
+    "local_walking": "6 km harbour",
+    "cost_per_day": "$110–180 / day",
+    "best_season": "May–Sep"
+  },
+  {
+    "stage": 2,
+    "station": "Lübeck",
+    "place_slug": "lubeck",
+    "role": "The capital",
+    "suggested_stay": "2 days",
+    "local_walking": "7 km island",
+    "cost_per_day": "$90–150 / day",
+    "best_season": "May–Sep, Dec"
+  },
+  {
+    "stage": 3,
+    "station": "Visby",
+    "place_slug": "visby",
+    "role": "The Baltic entrepôt",
+    "suggested_stay": "2 days",
+    "local_walking": "8 km wall and town",
+    "cost_per_day": "$100–170 / day",
+    "best_season": "Jun–Aug"
+  },
+  {
+    "stage": 4,
+    "station": "Gdańsk",
+    "place_slug": "gdansk",
+    "role": "The grain terminal",
+    "suggested_stay": "2 days",
+    "local_walking": "7 km old town",
+    "cost_per_day": "$70–120 / day",
+    "best_season": "May–Sep, Dec"
+  },
+  {
+    "stage": 5,
+    "station": "Riga",
+    "place_slug": "riga",
+    "role": "The Livonian port",
+    "suggested_stay": "2 days",
+    "local_walking": "7 km old town",
+    "cost_per_day": "$60–110 / day",
+    "best_season": "May–Sep"
+  },
+  {
+    "stage": 6,
+    "station": "Tallinn",
+    "place_slug": "tallinn",
+    "role": "The eastern wall",
+    "suggested_stay": "2 days",
+    "local_walking": "8 km old town",
+    "cost_per_day": "$70–120 / day",
+    "best_season": "May–Sep, Dec"
+  },
+  {
+    "stage": 7,
+    "station": "Novgorod",
+    "place_slug": "novgorod",
+    "role": "The fur end",
+    "suggested_stay": "2 days",
+    "local_walking": "8 km city",
+    "cost_per_day": "$50–90 / day",
+    "best_season": "May–Sep"
+  }
+]
