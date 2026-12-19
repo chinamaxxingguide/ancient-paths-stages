@@ -1,0 +1,59 @@
+{
+  "routes": [
+    {
+      "slug": "camino-frances",
+      "stages": 33,
+      "km_from_stages": 772.7
+    },
+    {
+      "slug": "camino-real",
+      "stages": 7,
+      "km_from_stages": null
+    },
+    {
+      "slug": "caravan",
+      "stages": 7,
+      "km_from_stages": null
+    },
+    {
+      "slug": "hanse",
+      "stages": 7,
+      "km_from_stages": null
+    },
+    {
+      "slug": "kumano",
+      "stages": 7,
+      "km_from_stages": null
+    },
+    {
+      "slug": "maritime-silk",
+      "stages": 5,
+      "km_from_stages": null
+    },
+    {
+      "slug": "qhapaq",
+      "stages": 7,
+      "km_from_stages": null
+    },
+    {
+      "slug": "silk",
+      "stages": 7,
+      "km_from_stages": null
+    },
+    {
+      "slug": "swahili-coast",
+      "stages": 7,
+      "km_from_stages": null
+    },
+    {
+      "slug": "tea-horse",
+      "stages": 5,
+      "km_from_stages": null
+    },
+    {
+      "slug": "west-highland-way",
+      "stages": 8,
+      "km_from_stages": 154
+    }
+  ]
+}
