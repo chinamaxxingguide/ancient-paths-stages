@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use these stage tables, cite the version you used."
+title: "Ancient Paths Stage Tables"
+abstract: "Ordered stage sequences for 11 long-distance historical routes (100 stages), with distance, ascent, descent, grade, overnight stop, season and cost where published."
+authors:
+  - name: "Chinamaxxing Guide"
+    website: "https://ancientpathsguide.com"
+version: 1.0.0
+date-released: "2026-12-19"
+license: CC-BY-4.0
+repository-code: "https://github.com/chinamaxxingguide/ancient-paths-stages"
+keywords:
+  - pilgrimage
+  - long-distance walking
+  - historical routes
+  - open data
+  - travel planning
