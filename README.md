@@ -59,6 +59,6 @@ Attribution: Chinamaxxing Guide, *Ancient Paths Stage Tables*, v1.0.0 (2026), ht
 
 ## Where this data is used
 
-These stage tables are the data behind **ancientpathsguide.com/data/**, and they are printed in the route books on the same site. The data page carries a "How to cite" block that points back here; the site footer repeats the link on every page.
+These stage tables are the data behind [ancientpathsguide.com/data](https://ancientpathsguide.com/data/), and they are printed in the route books on the same site. The data page carries a "How to cite" block that points back here; the site footer repeats the link on every page.
 
 Blank distances are deliberate: where a leg was a post station rather than a measured stretch, the distance is left empty instead of estimated. If you quote this, cite the version (v1.0.0).
