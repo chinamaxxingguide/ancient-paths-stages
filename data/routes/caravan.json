@@ -1,0 +1,72 @@
+[
+  {
+    "stage": 1,
+    "station": "Marrakech",
+    "place_slug": "marrakech",
+    "role": "The northern market",
+    "suggested_stay": "2–3 days",
+    "local_walking": "10 km medina",
+    "cost_per_day": "$70–130 / day",
+    "best_season": "Oct–Apr"
+  },
+  {
+    "stage": 2,
+    "station": "Aït Benhaddou",
+    "place_slug": "ait-benhaddou",
+    "role": "The Atlas crossing",
+    "suggested_stay": "1 day",
+    "local_walking": "3 km village",
+    "cost_per_day": "$60–100 / day",
+    "best_season": "Oct–Apr"
+  },
+  {
+    "stage": 3,
+    "station": "Ouarzazate",
+    "place_slug": "ouarzazate",
+    "role": "The gate of the desert",
+    "suggested_stay": "1–2 days",
+    "local_walking": "5 km town",
+    "cost_per_day": "$60–110 / day",
+    "best_season": "Oct–Apr"
+  },
+  {
+    "stage": 4,
+    "station": "Agdz",
+    "place_slug": "agdz",
+    "role": "The Draa oasis",
+    "suggested_stay": "1 day",
+    "local_walking": "5 km oasis",
+    "cost_per_day": "$50–90 / day",
+    "best_season": "Oct–Apr"
+  },
+  {
+    "stage": 5,
+    "station": "Zagora",
+    "place_slug": "zagora",
+    "role": "The last town",
+    "suggested_stay": "1–2 days",
+    "local_walking": "6 km town",
+    "cost_per_day": "$50–90 / day",
+    "best_season": "Oct–Apr"
+  },
+  {
+    "stage": 6,
+    "station": "M'Hamid",
+    "place_slug": "mhamid",
+    "role": "The last oasis",
+    "suggested_stay": "1–2 days",
+    "local_walking": "4 km oasis",
+    "cost_per_day": "$80–150 / day",
+    "best_season": "Oct–Apr"
+  },
+  {
+    "stage": 7,
+    "station": "Timbuktu",
+    "place_slug": "timbuktu",
+    "role": "The southern port",
+    "suggested_stay": "History",
+    "local_walking": "Not accessible",
+    "cost_per_day": "—",
+    "best_season": "—"
+  }
+]
