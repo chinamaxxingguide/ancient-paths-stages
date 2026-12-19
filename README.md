@@ -59,7 +59,7 @@ Attribution: Chinamaxxing Guide, *Ancient Paths Stage Tables*, v1.0.0 (2026), ht
 
 ## Coverage
 
-Eleven routes, 100 stages. The Ancient Paths Guide shop turns ten of them into books, and those ten are 92 of the stages. West Highland Way is in here because its stage table is finished, not because a book exists: there is no page for it on the site yet. The site's citation line says the same thing - eleven routes, 100 stages, 92 of them inside the ten books - so the two never disagree.
+Eleven routes, 100 stages. The Ancient Paths Guide shop turns ten of them into books, and those ten are 92 of the stages. West Highland Way is in here because its stage table is finished, not because a book exists. It has a page of its own - [ancientpathsguide.com/lines/west-highland-way](https://ancientpathsguide.com/lines/west-highland-way/) - that publishes the eight stages and says plainly that there is no book behind them. The site's citation line says the same thing: eleven routes, 100 stages, 92 of them inside the ten books.
 ## Where this data is used
 
 These stage tables are the data behind [ancientpathsguide.com/data](https://ancientpathsguide.com/data/), and they are printed in the route books on the same site. The data page carries a "How to cite" block that points back here; the site footer repeats the link on every page.
