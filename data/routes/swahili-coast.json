@@ -1,0 +1,72 @@
+[
+  {
+    "stage": 1,
+    "station": "Lamu",
+    "slug": "lamu",
+    "role": "The northern end",
+    "stay": "3 days",
+    "on_foot": "5 km of lanes",
+    "cost": "$50–90 / day",
+    "season": "Nov–Mar"
+  },
+  {
+    "stage": 2,
+    "station": "Malindi",
+    "slug": "malindi",
+    "role": "The Portuguese landfall",
+    "stay": "1–2 days",
+    "on_foot": "4 km of town",
+    "cost": "$40–80 / day",
+    "season": "Nov–Mar"
+  },
+  {
+    "stage": 3,
+    "station": "Mombasa",
+    "slug": "mombasa",
+    "role": "The great port",
+    "stay": "2–3 days",
+    "on_foot": "6 km of old town",
+    "cost": "$45–90 / day",
+    "season": "Nov–Mar"
+  },
+  {
+    "stage": 4,
+    "station": "Tanga",
+    "slug": "tanga",
+    "role": "The German port",
+    "stay": "1–2 days",
+    "on_foot": "4 km of town",
+    "cost": "$30–60 / day",
+    "season": "Nov–Mar"
+  },
+  {
+    "stage": 5,
+    "station": "Bagamoyo",
+    "slug": "bagamoyo",
+    "role": "The mainland terminus",
+    "stay": "1–2 days",
+    "on_foot": "4 km of town",
+    "cost": "$30–60 / day",
+    "season": "Nov–Mar"
+  },
+  {
+    "stage": 6,
+    "station": "Stone Town",
+    "slug": "stone-town",
+    "role": "The clove island",
+    "stay": "2–3 days",
+    "on_foot": "6 km of lanes",
+    "cost": "$50–100 / day",
+    "season": "Jun–Oct"
+  },
+  {
+    "stage": 7,
+    "station": "Kilwa Kisiwani",
+    "slug": "kilwa",
+    "role": "The gold port",
+    "stay": "2 days",
+    "on_foot": "3 km of ruins",
+    "cost": "$60–100 / day",
+    "season": "Jun–Oct"
+  }
+]
