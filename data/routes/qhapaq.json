@@ -1,0 +1,72 @@
+[
+  {
+    "stage": 1,
+    "station": "Cusco",
+    "place_slug": "cusco",
+    "role": "The knot",
+    "suggested_stay": "3 days",
+    "local_walking": "10 km city",
+    "cost_per_day": "$50–100 / day",
+    "best_season": "May–Sep"
+  },
+  {
+    "stage": 2,
+    "station": "Chinchero",
+    "place_slug": "chinchero",
+    "role": "The highland estate",
+    "suggested_stay": "1 day",
+    "local_walking": "4 km village",
+    "cost_per_day": "$40–70 / day",
+    "best_season": "May–Sep"
+  },
+  {
+    "stage": 3,
+    "station": "Pisac",
+    "place_slug": "pisac",
+    "role": "The valley control point",
+    "suggested_stay": "1–2 days",
+    "local_walking": "6 km ruins",
+    "cost_per_day": "$40–80 / day",
+    "best_season": "May–Sep"
+  },
+  {
+    "stage": 4,
+    "station": "Ollantaytambo",
+    "place_slug": "ollantaytambo",
+    "role": "The royal estate",
+    "suggested_stay": "1–2 days",
+    "local_walking": "5 km town and ruins",
+    "cost_per_day": "$50–90 / day",
+    "best_season": "May–Sep"
+  },
+  {
+    "stage": 5,
+    "station": "Km 82",
+    "place_slug": "km-82",
+    "role": "The trailhead",
+    "suggested_stay": "4 days",
+    "local_walking": "43 km trail",
+    "cost_per_day": "$250–450 permit + agency",
+    "best_season": "May–Sep"
+  },
+  {
+    "stage": 6,
+    "station": "Machu Picchu",
+    "place_slug": "machu-picchu",
+    "role": "The royal retreat",
+    "suggested_stay": "1 day",
+    "local_walking": "5 km site",
+    "cost_per_day": "$45–70 entry + train",
+    "best_season": "May–Sep"
+  },
+  {
+    "stage": 7,
+    "station": "Aguas Calientes",
+    "place_slug": "aguas-calientes",
+    "role": "The base town",
+    "suggested_stay": "1 day",
+    "local_walking": "4 km town",
+    "cost_per_day": "$50–100 / day",
+    "best_season": "May–Sep"
+  }
+]
