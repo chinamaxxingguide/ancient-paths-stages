@@ -1,0 +1,72 @@
+[
+  {
+    "stage": 1,
+    "station": "Kyoto",
+    "place_slug": "kyoto",
+    "role": "The departure",
+    "suggested_stay": "4 days",
+    "local_walking": "14 km city",
+    "cost_per_day": "¥15,000–25,000 / day",
+    "best_season": "Mar–Apr, Oct–Nov"
+  },
+  {
+    "stage": 2,
+    "station": "Takijiri-ōji",
+    "place_slug": "takijiri-oji",
+    "role": "The first gate",
+    "suggested_stay": "2 days",
+    "local_walking": "13 km to Chikatsuyu",
+    "cost_per_day": "¥10,000–16,000 / day",
+    "best_season": "Apr–May, Oct–Nov"
+  },
+  {
+    "stage": 3,
+    "station": "Chikatsuyu",
+    "place_slug": "chikatsuyu",
+    "role": "The village under the pass",
+    "suggested_stay": "2 days",
+    "local_walking": "21.5 km to Hongū",
+    "cost_per_day": "¥10,000–16,000 / day",
+    "best_season": "Apr–May, Oct–Nov"
+  },
+  {
+    "stage": 4,
+    "station": "Hongū",
+    "place_slug": "kumano-kodo",
+    "role": "The middle shrine",
+    "suggested_stay": "4 days",
+    "local_walking": "38 km from Takijiri",
+    "cost_per_day": "¥12,000–20,000 / day",
+    "best_season": "Apr–May, Oct–Nov"
+  },
+  {
+    "stage": 5,
+    "station": "Yunomine",
+    "place_slug": "yunomine",
+    "role": "The bath",
+    "suggested_stay": "2 days",
+    "local_walking": "5 km valley",
+    "cost_per_day": "¥12,000–20,000 / day",
+    "best_season": "Apr–May, Oct–Nov"
+  },
+  {
+    "stage": 6,
+    "station": "Nachi",
+    "place_slug": "nachi",
+    "role": "The last shrine",
+    "suggested_stay": "2 days",
+    "local_walking": "3 km shrine paths",
+    "cost_per_day": "¥12,000–20,000 / day",
+    "best_season": "Apr–May, Oct–Nov"
+  },
+  {
+    "stage": 7,
+    "station": "Shingū",
+    "place_slug": "shingu",
+    "role": "The river mouth",
+    "suggested_stay": "2 days",
+    "local_walking": "5 km town",
+    "cost_per_day": "¥10,000–18,000 / day",
+    "best_season": "Mar–May, Oct–Nov"
+  }
+]
