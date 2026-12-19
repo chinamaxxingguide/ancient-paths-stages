@@ -1,0 +1,52 @@
+[
+  {
+    "stage": 1,
+    "station": "Quanzhou",
+    "place_slug": "quanzhou",
+    "role": "The Chinese port",
+    "suggested_stay": "2–3 days",
+    "local_walking": "6 km on foot",
+    "cost_per_day": "¥250–450",
+    "best_season": "Oct–Apr"
+  },
+  {
+    "stage": 2,
+    "station": "Hoi An",
+    "place_slug": "hoi-an",
+    "role": "The Vietnamese stop",
+    "suggested_stay": "2 days",
+    "local_walking": "4 km on foot",
+    "cost_per_day": "¥200–400",
+    "best_season": "Feb–Aug"
+  },
+  {
+    "stage": 3,
+    "station": "Malacca",
+    "place_slug": "malacca",
+    "role": "The strait",
+    "suggested_stay": "2",
+    "local_walking": "5 km on foot",
+    "cost_per_day": "¥200–380",
+    "best_season": "Dec–Mar"
+  },
+  {
+    "stage": 4,
+    "station": "Kochi",
+    "place_slug": "kochi",
+    "role": "The pepper coast",
+    "suggested_stay": "2",
+    "local_walking": "5 km on foot",
+    "cost_per_day": "¥200–350",
+    "best_season": "Oct–Mar"
+  },
+  {
+    "stage": 5,
+    "station": "Hormuz",
+    "place_slug": "hormuz",
+    "role": "The gulf",
+    "suggested_stay": "1–2 days",
+    "local_walking": "3 km on foot",
+    "cost_per_day": "¥150–300",
+    "best_season": "Nov–Mar"
+  }
+]
