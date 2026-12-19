@@ -1,0 +1,66 @@
+[
+  {
+    "stage": 1,
+    "from": "Milngavie",
+    "to": "Drymen",
+    "miles": 12,
+    "km": 19,
+    "note": "Flat warm-up on paths and tracks through Mugdock Country Park; the official route skirts Drymen."
+  },
+  {
+    "stage": 2,
+    "from": "Drymen",
+    "to": "Rowardennan",
+    "miles": 15,
+    "km": 24,
+    "note": "Over Conic Hill and down to the east shore of Loch Lomond; the camping permit season starts 1 March."
+  },
+  {
+    "stage": 3,
+    "from": "Rowardennan",
+    "to": "Inverarnan",
+    "miles": 14,
+    "km": 22.5,
+    "note": "The rocky, up-and-down north shore of Loch Lomond — slower than the distance suggests."
+  },
+  {
+    "stage": 4,
+    "from": "Inverarnan",
+    "to": "Tyndrum",
+    "miles": 12,
+    "km": 19.5,
+    "note": "Up Glen Falloch and through Strathfillan, with railway exits at Ardlui, Crianlarich and Tyndrum."
+  },
+  {
+    "stage": 5,
+    "from": "Tyndrum",
+    "to": "Inveroran",
+    "miles": 9,
+    "km": 14.5,
+    "note": "A short day onto the edge of Rannoch Moor; easy to merge with the next section."
+  },
+  {
+    "stage": 6,
+    "from": "Inveroran",
+    "to": "Kingshouse",
+    "miles": 10,
+    "km": 16,
+    "note": "Across open Rannoch Moor: no shelter, so the forecast decides the day."
+  },
+  {
+    "stage": 7,
+    "from": "Kingshouse",
+    "to": "Kinlochleven",
+    "miles": 9,
+    "km": 14.5,
+    "note": "Over the Devil's Staircase (548 m / 1,800 ft — the highest point of the Way) and down to Kinlochleven."
+  },
+  {
+    "stage": 8,
+    "from": "Kinlochleven",
+    "to": "Fort William",
+    "miles": 15,
+    "km": 24,
+    "note": "Through Lairig Mor and down to Fort William under Ben Nevis — the long finishing day."
+  }
+]
